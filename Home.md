@@ -9,6 +9,8 @@ API 명세서
 
 ## perfume
 * [`/perfume/search` - 향수 리스트 검색](향수리스트검색)
+*[`/perfume/recommend/new` - 새로운 향수 추천](새로운향수추천)
+*[`/perfume/recommend/based` - 기존 향수 기반 추천](기존향수기반추천)
 
 ## scrap
 * [`/scrap` - 스크랩 변경](스크랩변경)
