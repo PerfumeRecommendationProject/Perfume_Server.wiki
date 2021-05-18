@@ -6,3 +6,6 @@ API 명세서
 
 ## user
 * [`/auth/login` - 카카오 로그인](카카오로그인)
+
+## perfume
+* [`/perfuem/search` - 검색](검색)
