@@ -1,0 +1,8 @@
+Welcome to the ARvocaDo_Server wiki!
+
+API 명세서
+
+### BASE URL : 13.209.121.249
+
+## user
+* [`/auth/login` - 카카오 로그인](카카오로그인)
