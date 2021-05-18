@@ -1,4 +1,4 @@
-Welcome to the ARvocaDo_Server wiki!
+Welcome to the Perfume_Server wiki!
 
 API 명세서
 
