@@ -8,4 +8,8 @@ API 명세서
 * [`/auth/login` - 카카오 로그인](카카오로그인)
 
 ## perfume
-* [`/perfuem/search` - 향수 리스트 검색](검색)
+* [`/perfume/search` - 향수 리스트 검색](검색)
+
+## scrap
+* [`/scrap` - 스크랩 변경](스크랩변경)
+* [`/scrap` - 스크랩 조회](스크랩조회)
